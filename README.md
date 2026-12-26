@@ -1,0 +1,2 @@
+# mg-stack
+lab: stack
